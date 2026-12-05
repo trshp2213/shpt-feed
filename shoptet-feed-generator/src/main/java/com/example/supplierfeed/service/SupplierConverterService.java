@@ -11,6 +11,8 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 import java.io.InputStream;
+import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.text.Normalizer;
 import java.util.*;
 
@@ -28,6 +30,8 @@ import java.util.*;
 @Service
 public class SupplierConverterService {
 
+    private static final BigDecimal FIVE_CENTS = new BigDecimal("0.05");
+
     @Value("${supplier.name:supplier}")
     private String name;
 
@@ -43,6 +47,14 @@ public class SupplierConverterService {
 
     @Value("${supplier.eur-rate:4.2}")
     private double eurRate;
+
+    /** Marża jako mnożnik ceny w EUR (jak tupti.price-multiplier); działa przy price-rounding: ceil-5. */
+    @Value("${supplier.price-multiplier:1}")
+    private BigDecimal priceMultiplier;
+
+    /** nearest-10 (domyślnie: najbliższe 10 eurocentów, bez marży) albo ceil-5 (marża + w górę do 5 centów). */
+    @Value("${supplier.price-rounding:nearest-10}")
+    private String priceRounding;
 
     @Value("${supplier.currency:EUR}")
     private String currency;
@@ -160,9 +172,19 @@ public class SupplierConverterService {
     }
 
     double price(double source) {
-        return "EUR".equalsIgnoreCase(sourceCurrency)
-                ? PriceUtils.roundToNearestTenCents(source)
-                : PriceUtils.convertAndRound(source, eurRate);
+        if (!"ceil-5".equalsIgnoreCase(priceRounding)) {
+            return "EUR".equalsIgnoreCase(sourceCurrency)
+                    ? PriceUtils.roundToNearestTenCents(source)
+                    : PriceUtils.convertAndRound(source, eurRate);
+        }
+        // Jak w Tupti: cena w EUR x mnożnik (marża), w górę do pełnych 5 centów.
+        BigDecimal eur = BigDecimal.valueOf(source);
+        if (!"EUR".equalsIgnoreCase(sourceCurrency)) {
+            eur = eur.divide(BigDecimal.valueOf(eurRate), 10, RoundingMode.HALF_UP);
+        }
+        return eur.multiply(priceMultiplier)
+                .divide(FIVE_CENTS, 0, RoundingMode.CEILING).multiply(FIVE_CENTS)
+                .setScale(2, RoundingMode.HALF_UP).doubleValue();
     }
 
     String category(String plPath, Map<String, String> sk) {
