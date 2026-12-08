@@ -74,9 +74,6 @@ output:
   cache-path: output/translation-cache.json
 
 shoptet:
-  # Carinio celowo ze starą nazwą (stany pomijane): część stanów leży w "Východzí sklad",
-  # więc zapis do "Sklad 2" by je zdublował. Zmienić dopiero po wyzerowaniu tamtych.
-  warehouse-name: Sklad
   # Stawka VAT sklepu (Slowacja: 23%) - wysylana informacyjnie w tagu VAT.
   # PRICE i PRICE_VAT trzymaja te sama wartosc brutto (patrz ShoptetXmlWriterService).
   vat-rate: 23
