@@ -30,6 +30,10 @@ public class ShoptetXmlWriterService {
     @Value("${shoptet.vat-rate:23}")
     private double vatRate;
 
+    /** Nazwa magazynu w sklepie; nieznaną nazwę Shoptet pomija (UNKNOWN_STOCK_NAME). */
+    @Value("${shoptet.warehouse-name:Sklad 2}")
+    private String warehouseName;
+
     public void write(List<ShoptetItem> items) throws Exception {
         DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
         DocumentBuilder builder = factory.newDocumentBuilder();
@@ -105,7 +109,7 @@ public class ShoptetXmlWriterService {
             stock.appendChild(warehouses);
             Element warehouse = doc.createElement("WAREHOUSE");
             warehouses.appendChild(warehouse);
-            addEl(doc, warehouse, "NAME", "Sklad");
+            addEl(doc, warehouse, "NAME", warehouseName);
             addEl(doc, warehouse, "VALUE", String.valueOf(stockValue));
 
             if (notBlank(item.getAvailability())) {
