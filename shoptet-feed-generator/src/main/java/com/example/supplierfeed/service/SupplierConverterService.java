@@ -52,7 +52,7 @@ public class SupplierConverterService {
     @Value("${supplier.price-multiplier:1}")
     private BigDecimal priceMultiplier;
 
-    /** nearest-10 (domyślnie: najbliższe 10 eurocentów, bez marży) albo ceil-5 (marża + w górę do 5 centów). */
+    /** nearest-10 (domyślnie, bez marży), ceil-5 (marża, w górę do 5 centów) albo cent (marża, do pełnych centów). */
     @Value("${supplier.price-rounding:nearest-10}")
     private String priceRounding;
 
@@ -172,7 +172,8 @@ public class SupplierConverterService {
     }
 
     double price(double source) {
-        if (!"ceil-5".equalsIgnoreCase(priceRounding)) {
+        boolean toCent = "cent".equalsIgnoreCase(priceRounding);
+        if (!toCent && !"ceil-5".equalsIgnoreCase(priceRounding)) {
             return "EUR".equalsIgnoreCase(sourceCurrency)
                     ? PriceUtils.roundToNearestTenCents(source)
                     : PriceUtils.convertAndRound(source, eurRate);
@@ -182,6 +183,7 @@ public class SupplierConverterService {
         if (!"EUR".equalsIgnoreCase(sourceCurrency)) {
             eur = eur.divide(BigDecimal.valueOf(eurRate), 10, RoundingMode.HALF_UP);
         }
+        if (toCent) return eur.multiply(priceMultiplier).setScale(2, RoundingMode.HALF_UP).doubleValue();
         return eur.multiply(priceMultiplier)
                 .divide(FIVE_CENTS, 0, RoundingMode.CEILING).multiply(FIVE_CENTS)
                 .setScale(2, RoundingMode.HALF_UP).doubleValue();

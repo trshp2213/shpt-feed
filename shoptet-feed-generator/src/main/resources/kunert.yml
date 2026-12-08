@@ -10,10 +10,10 @@ supplier:
   category-root: KUNERT
   source-currency: PLN
   # Cena = cena z feedu (PLN) / kurs PLN/EUR (stały, jak w Carinio) x mnożnik 1.25 (marża 25% od ceny publicznej z feedu),
-  # zaokrąglona W GÓRĘ do 5 eurocentów. PRICE i PRICE_VAT mają tę samą wartość.
+  # zaokrąglona do pełnych centów. PRICE i PRICE_VAT mają tę samą wartość.
   eur-rate: 4.2
   price-multiplier: 1.25
-  price-rounding: ceil-5
+  price-rounding: cent
   currency: EUR
   code-prefix: "KUNERT-"
   default-manufacturer: KUNERT
