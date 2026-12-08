@@ -9,10 +9,10 @@ supplier:
   feed-url: ${KUNERT_FEED_URL:https://kunert.world/xml-porownywarki/ceneo/?hash=zdefiniuj-haslo}
   category-root: KUNERT
   source-currency: PLN
-  # Cena = cena z feedu (PLN) / kurs PLN/EUR (stały, jak w Carinio) x mnożnik (marża jak w Tupti),
+  # Cena = cena z feedu (PLN) / kurs PLN/EUR (stały, jak w Carinio) x mnożnik 1.25 (marża 25% od ceny publicznej z feedu),
   # zaokrąglona W GÓRĘ do 5 eurocentów. PRICE i PRICE_VAT mają tę samą wartość.
   eur-rate: 4.2
-  price-multiplier: 2
+  price-multiplier: 1.25
   price-rounding: ceil-5
   currency: EUR
   code-prefix: "KUNERT-"
