@@ -857,6 +857,43 @@
     </LOGISTIC>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Kabínový kufor + veľký + stredný + Viaggio kufor – prémiová cestovná súprava</NAME>
+    <SHORT_DESCRIPTION>Sada cestovných kufrov – 5 kusov – čierna sada kufra na kolieskach Štýlový a moderný ružový cestovný kufor je ideálnym riešením pre ľudí, ktorí často cestujú a potrebujú pevnú, praktickú a elegantnú batožinu.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Sada cestovných kufrov – 5 kusov – čierna sada kufra na kolieskach&lt;/p&gt;&lt;p&gt;Štýlový a moderný ružový cestovný kufor je ideálnym riešením pre ľudí, ktorí často cestujú a potrebujú pevnú, praktickú a elegantnú batožinu. Sada vyniká minimalistickým dizajnom s geometrickými, diagonálnymi drážkami, ktoré kufrom dodávajú moderný charakter a zvyšujú odolnosť povrchu proti poškriabaniu.&lt;/p&gt;&lt;p&gt;Sada obsahuje trojkolesové kufre rôznych veľkostí (veľká, stredná a kabína) a dva kufre na toaletné potreby/príručnú batožinu, ktoré sa skvele hodia ako príručná batožina, tašky na notebooky, dokumenty alebo kozmetika. Vďaka tomu je sada ideálna na krátke víkendové výlety, služobné cesty a dlhé dovolenky.&lt;/p&gt;&lt;p&gt;Kufre majú teleskopické, vysúvacie rukoväte, ktoré uľahčujú prenášanie, ako aj pohodlné rukoväte na prenášanie. Otočné kolieska zabezpečujú plynulé manévrovanie v každom smere – či už na letisku, vlakovej stanici alebo v hoteli. Súprava nie je len praktická, ale aj veľmi elegantná, čo ju robí ideálnou voľbou pre obchodné aj cestovné štýly.&lt;/p&gt;&lt;p&gt;Je to vynikajúca voľba pre tých, ktorí hľadajú odolnú súpravu kufrov na kolieskach, ktorá spája estetiku, funkčnosť a jednoduchosť použitia.&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Kľúčové vlastnosti produktu&lt;/p&gt;&lt;p&gt;Sada 5 kusov (3 debny + 2 debny)&lt;/p&gt;&lt;p&gt;elegantná ružová farba – všestranná a nadčasová&lt;/p&gt;&lt;p&gt;moderný dizajn s reliéfom odolným voči poškriabaniu&lt;/p&gt;&lt;p&gt;Teleskopické rukoväte a pohodlné nosné madlá&lt;/p&gt;&lt;p&gt;Kufre na kolieskach – jednoduchá manipulácia a komfort cestovania&lt;/p&gt;&lt;p&gt;Ideálne na lietadlá, vlaky, autá, dovolenky a služobné cesty&lt;/p&gt;&lt;p&gt;Kozmetické tašky ideálne na dokumenty, kozmetiku, cestovné doplnky&lt;/p&gt;&lt;p&gt;Aplikácie&lt;/p&gt;&lt;p&gt;Letecká doprava (kabínový kufor)&lt;/p&gt;&lt;p&gt;Sviatky a dovolenky&lt;/p&gt;&lt;p&gt;Služobné cesty a služobné cesty&lt;/p&gt;&lt;p&gt;víkendové výlety&lt;/p&gt;&lt;p&gt;rodinná batožina&lt;/p&gt;&lt;p&gt;Cestovanie do zahraničia&lt;/p&gt;&lt;p&gt;batožina ako darček&lt;/p&gt;&lt;p&gt;Rozmery:&lt;/p&gt;&lt;p&gt;XXL - 78 x 48 x 30 cm&lt;/p&gt;&lt;p&gt;XL - 67 x 41 x 26 cm&lt;/p&gt;&lt;p&gt;D - 56 x 36 x 23 cm&lt;/p&gt;&lt;p&gt;M - 33x 33x 17 cm - púzdro&lt;/p&gt;&lt;p&gt;S - 29 x 27 x 15 cm - púzdro&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>KUNERT</MANUFACTURER>
+    <VISIBILITY>visible</VISIBILITY>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <CATEGORIES>
+      <CATEGORY>KUNERT &gt; Šport a cestovný ruch &gt; Kufre</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://kunert.world/img/products/15/18/4_max.jpg</IMAGE>
+    </IMAGES>
+    <CODE>KUNERT-1518</CODE>
+    <EXTERNAL_CODE>1518</EXTERNAL_CODE>
+    <EAN>5905629430069</EAN>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>99.40</PRICE>
+    <PRICE_VAT>99.40</PRICE_VAT>
+    <VAT>23</VAT>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Sklad 2</NAME>
+          <VALUE>19</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Skladom</AVAILABILITY>
+    <VISIBLE>1</VISIBLE>
+    <LOGISTIC>
+      <WEIGHT>11.000</WEIGHT>
+      <WIDTH>78</WIDTH>
+      <DEPTH>48</DEPTH>
+      <HEIGHT>30</HEIGHT>
+    </LOGISTIC>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Luxusné cestovné kufre 5-v-1 Cappuccino Viaggio – tvrdé puzdro, tiché kolieska</NAME>
     <SHORT_DESCRIPTION>Sada bielych cestovných kufrov – 5 kusov Viaggio – súprava kufrov na kolieskach Štýlová a moderná cestovná kufra v farbe cappuccino je ideálnym riešením pre ľudí, ktorí často cestujú a potrebujú pevnú, praktickú a elegantnú batožinu.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Sada bielych cestovných kufrov – 5 kusov Viaggio – súprava kufrov na kolieskach&lt;/p&gt;&lt;p&gt;Štýlová a moderná cestovná kufra v farbe cappuccino je ideálnym riešením pre ľudí, ktorí často cestujú a potrebujú pevnú, praktickú a elegantnú batožinu. Sada sa vyznačuje minimalistickým dizajnom s geometrickými, diagonálnymi drážkami, ktoré kufrom dodávajú moderný charakter a zvyšujú odolnosť povrchu proti poškriabaniu.&lt;/p&gt;&lt;p&gt;Sada obsahuje trojkolesové kufre rôznych veľkostí (veľká, stredná a kabína) a dva kufre na toaletné potreby/príručnú batožinu, ktoré sa skvele hodia ako príručná batožina, tašky na notebooky, dokumenty alebo kozmetika. Vďaka tomu je sada ideálna na krátke víkendové výlety, služobné cesty a dlhé dovolenky.&lt;/p&gt;&lt;p&gt;Kufre majú teleskopické, vysúvacie rukoväte, ktoré uľahčujú prenášanie, ako aj pohodlné rukoväte na prenášanie. Otočné kolieska zabezpečujú plynulé manévrovanie v každom smere – či už na letisku, vlakovej stanici alebo v hoteli. Súprava nie je len praktická, ale aj veľmi elegantná, čo ju robí ideálnou voľbou pre obchodné aj cestovné štýly.&lt;/p&gt;&lt;p&gt;Je to vynikajúca voľba pre tých, ktorí hľadajú odolnú súpravu kufrov na kolieskach, ktorá spája estetiku, funkčnosť a jednoduchosť použitia.&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Kľúčové vlastnosti produktu&lt;/p&gt;&lt;p&gt;Sada 5 kusov (3 debny + 2 debny)&lt;/p&gt;&lt;p&gt;elegantná biela farba – všestranná a nadčasová&lt;/p&gt;&lt;p&gt;moderný dizajn s reliéfom odolným voči poškriabaniu&lt;/p&gt;&lt;p&gt;Teleskopické rukoväte a pohodlné nosné madlá&lt;/p&gt;&lt;p&gt;Kufre na kolieskach – jednoduchá manipulácia a komfort cestovania&lt;/p&gt;&lt;p&gt;Ideálne na lietadlá, vlaky, autá, dovolenky a služobné cesty&lt;/p&gt;&lt;p&gt;Kozmetické tašky ideálne na dokumenty, kozmetiku, cestovné doplnky&lt;/p&gt;&lt;p&gt;Rozmery:&lt;/p&gt;&lt;p&gt;XXL - 78 x 48 x 30 cm&lt;/p&gt;&lt;p&gt;XL - 67 x 41 x 26 cm&lt;/p&gt;&lt;p&gt;D - 56 x 36 x 23 cm&lt;/p&gt;&lt;p&gt;M - 33x 33x 17 cm - púzdro&lt;/p&gt;&lt;p&gt;S - 29 x 27 x 15 cm - púzdro&lt;/p&gt;&lt;p&gt;Aplikácie&lt;/p&gt;&lt;p&gt;Letecká doprava (kabínový kufor)&lt;/p&gt;&lt;p&gt;Sviatky a dovolenky&lt;/p&gt;&lt;p&gt;Služobné cesty a služobné cesty&lt;/p&gt;&lt;p&gt;víkendové výlety&lt;/p&gt;&lt;p&gt;rodinná batožina&lt;/p&gt;&lt;p&gt;Cestovanie do zahraničia&lt;/p&gt;&lt;p&gt;batožina ako darček&lt;/p&gt;&lt;p&gt; &lt;/p&gt;</DESCRIPTION>
@@ -4644,40 +4681,6 @@
     </LOGISTIC>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>JOHN 120 CM Strong MMA Kickboxing tréningová taška Domáca posilňovňa</NAME>
-    <SHORT_DESCRIPTION>&#129354; 50 KG TRÉNINGOVÝ VAK – TRÉNUJTE TVRDŠIE. UDIERAJ SEBAVEDOMEJŠIE.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&#129354; 50 KG TRÉNINGOVÝ VAK – TRÉNUJTE TVRDŠIE. UDIERAJ SEBAVEDOMEJŠIE. NIKDY SA NEVZDÁVAJ!&lt;/p&gt;&lt;p&gt;Hľadáte pevný tréningový vak, ktorý vám umožní trénovať silu, rýchlosť, techniku a kondíciu bez toho, aby ste opustili domov? Tento model bol vytvorený pre intenzívny box, kickbox, MMA a všeobecný fitness tréning.&lt;/p&gt;&lt;p&gt;Jeho ťažká hmotnosť, pevná konštrukcia a stabilné uchytenie robia z tašky ideálnu kombináciu intenzívnych boxerských kombinácií aj tréning kopov.&lt;/p&gt;&lt;p&gt;&#128293; 50 KG – HMOTNOSŤ, KTORÚ POCÍTITE PRI KAŽDOM ÚDERE&lt;/p&gt;&lt;p&gt;Váži až 50 kg a poskytuje správnu stabilitu počas dynamického tréningu. Ťažký vak umožňuje pracovať na sile a presnosti úderov a zároveň umožňuje rýchle kombinácie a silné kopy.&lt;/p&gt;&lt;p&gt;Toto je vybavenie pre ľudí, ktorí nechcú len "trafiť do vreca" – chcú naozaj trénovať.&lt;/p&gt;&lt;p&gt;&#128170; IDEÁLNE NA TRÉNING CELÉHO TELA&lt;/p&gt;&lt;p&gt;Jedna taška vám poskytuje obrovské možnosti tréningu:&lt;/p&gt;&lt;p&gt;Box – postupka, hák, háky a plné kombinácie,&lt;/p&gt;&lt;p&gt;kickbox – tréning úderov a kopov,&lt;/p&gt;&lt;p&gt;MMA – zlepšenie dynamiky, sily a kondície,&lt;/p&gt;&lt;p&gt;kardio tréning – intenzívna práca celého tela,&lt;/p&gt;&lt;p&gt;Silový a vytrvalostný tréning – budovanie sily a vytrvalosti.&lt;/p&gt;&lt;p&gt;Pravidelný tréning na taške pomáha rozvíjať silu, kondíciu, motorickú koordináciu, rýchlosť a vytrvalosť, a pri vysokej intenzite je tiež skvelým spôsobom, ako spáliť kalórie a uvoľniť napätie.&lt;/p&gt;&lt;p&gt;⛓️ PEVNÉ UPEVNENIE REŤAZE&lt;/p&gt;&lt;p&gt;Taška je vybavená kovovými reťazami a karabínou, vďaka čomu ju môžete pohodlne zavesiť v pripravenom tréningovom priestore.&lt;/p&gt;&lt;p&gt;Štyri upevňovacie body pomáhajú rovnomerne rozložiť záťaž a stabilizovať tašku počas tréningu. Takto sa môžete sústrediť na ďalšiu kombináciu namiesto obáv o príslušenstvo.&lt;/p&gt;&lt;p&gt;&#128737;️ ODOLNÁ KONŠTRUKCIA PRE INTENZÍVNY TRÉNING&lt;/p&gt;&lt;p&gt;Veľká nárazová plocha je navrhnutá na bežné používanie. Silné prešívanie, pevné upevňovacie prvky a odolný povrch vytvárajú konštrukciu pripravenú na viaceré nárazy a kopy.&lt;/p&gt;&lt;p&gt;Čierno-červený dizajn ešte viac dodáva taške profesionálny, športový charakter.&lt;/p&gt;&lt;p&gt;&#128207; ŠPECIFIKÁCIE&lt;/p&gt;&lt;p&gt;Celková výška tašky: 120 cm Priemer: 35 cm Dĺžka reťazí s karabínou: 43 cm Hmotnosť: 50 kg Farba: čierna a červená Upevnenie: reťaze + karabína Určené použitie: box, kickboxing, MMA, kondičný a všeobecný fitness tréning&lt;/p&gt;&lt;p&gt;&#127968; TRÉNUJTE KDEKOĽVEK CHCETE&lt;/p&gt;&lt;p&gt;Taška skvele funguje ako súčasť domácej tréningovej zóny, garáže, posilňovne alebo športovej haly. Jej rozmery poskytujú veľkú plochu na tréning rúk aj nôh.&lt;/p&gt;&lt;p&gt;&#128308; NIKDY SA NEVZDÁVAJTE – NECHAJTE KAŽDÝ TRÉNING MAŤ SVOJ ÚČEL&lt;/p&gt;&lt;p&gt;Výrazný čierno-červený dizajn a nápis "NEVER GIVE USE" zdôrazňujú športový charakter produktu a pripomínajú nám najdôležitejší tréningový princíp:&lt;/p&gt;&lt;p&gt;Nevzdávajte sa, pracujte na sebe a pri každom tréningu posúvajte svoje vlastné hranice.&lt;/p&gt;&lt;p&gt;⭐ KĽÚČOVÉ VÝHODY&lt;/p&gt;&lt;p&gt;✔ až 50 kg hmotnosť – pevný základ pre intenzívny tréning ✔ 120 cm výška – veľká úderová ✔ plocha 35 cm priemer – pohodlná tréningová kombinácia ✔ reťaze dĺžky 43 cm s karabínou ✔ so 4-bodovým zavesením zabezpečujúca stabilné rozloženie záťaže ✔ Odolná konštrukcia navrhnutá pre pravidelný tréning ✔ možnosť tréningu úderov a kopov ✔ ideálna pre tréning sily, kondície, rýchlosti a koordinácie ✔ MMA ✔, dynamický športový dizajn NIKDY SA NEVZDÁVAJ&lt;/p&gt;&lt;p&gt;&#129354; NEČAKAJ NA FORMULÁR. POSTAV HO.&lt;/p&gt;&lt;p&gt;50 kg pevného tréningového vybavenia, pripraveného na každý ďalší úder.&lt;/p&gt;&lt;p&gt;NIKDY SA NEVZDÁVAJTE – navite si rukavice a začnite trénovať!&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>KUNERT</MANUFACTURER>
-    <VISIBILITY>visible</VISIBILITY>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <CATEGORIES>
-      <CATEGORY>KUNERT &gt; Šport a cestovný ruch &gt; Bojové športy</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://kunert.world/img/products/18/49/7_max.jpg</IMAGE>
-    </IMAGES>
-    <CODE>KUNERT-1849</CODE>
-    <EXTERNAL_CODE>1849</EXTERNAL_CODE>
-    <EAN>5905629431059</EAN>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>50.30</PRICE>
-    <PRICE_VAT>50.30</PRICE_VAT>
-    <VAT>23</VAT>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Sklad 2</NAME>
-          <VALUE>19</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Skladom</AVAILABILITY>
-    <VISIBLE>1</VISIBLE>
-    <LOGISTIC>
-      <WEIGHT>50.000</WEIGHT>
-    </LOGISTIC>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>HULK 180 CM PROTIŠOKOVÝ BOXOVACÍ VAK – PROFESIONÁLNY TRÉNING DOMA AJ V POSILŇOVNI</NAME>
     <SHORT_DESCRIPTION>180 CM PROTIŠOKOVÝ STOJACI BOXOVACÍ VAK – PROFESIONÁLNY TRÉNING DOMA AJ V POSILŇOVNI Maximálna stabilita, maximálna odolnosť, maximálne efekty Profesionálny boxerský vak v stoji s výškou 180 cm je vynikajúcim riešením pre tých, ktorí trénujú box, kickbox, MMA, Muay Thai a fitness tréning.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;180 CM PROTIŠOKOVÝ STOJACI BOXOVACÍ VAK – PROFESIONÁLNY TRÉNING DOMA AJ V POSILŇOVNI&lt;/p&gt;&lt;p&gt;Maximálna stabilita, maximálna odolnosť, maximálne efekty&lt;/p&gt;&lt;p&gt;Profesionálny boxerský vak v stoji s výškou 180 cm je vynikajúcim riešením pre tých, ktorí trénujú box, kickbox, MMA, Muay Thai a fitness tréning. Vďaka svojej vysokej výške umožňuje vykonávať techniky rúk aj kopy na rôznych úrovniach.&lt;/p&gt;&lt;p&gt;Systém Anti-Shock účinne absorbuje nárazovú silu, znižuje vibrácie a zvyšuje komfort pri tréningu. Je ideálnou voľbou pre začiatočníkov aj pokročilých športovcov.&lt;/p&gt;&lt;p&gt;PROTINÁRAZOVÝ SYSTÉM – VÄČŠÍ KOMFORT PRI TRÉNINGU&lt;/p&gt;&lt;p&gt;Moderný tlmiaci systém absorbuje energiu nárazov a kopov, čo vám umožňuje:&lt;/p&gt;&lt;p&gt;&#129354; znižuje namáhanie kĺbov a zápästia&lt;/p&gt;&lt;p&gt;&#129354; znižuje vibrácie počas tréningu&lt;/p&gt;&lt;p&gt;&#129354; zvyšuje bezpečnosť pri cvičení&lt;/p&gt;&lt;p&gt;&#129354; zabezpečuje plynulejšiu chodbu vrecka&lt;/p&gt;&lt;p&gt;&#129354; zlepšuje pohodlie počas intenzívnych tréningov&lt;/p&gt;&lt;p&gt;KĽÚČOVÉ VÝHODY&lt;/p&gt;&lt;p&gt;✅ Výška až 180 cm&lt;/p&gt;&lt;p&gt;✅ Voľne stojaca konštrukcia – nie je potrebné upevňovať strop&lt;/p&gt;&lt;p&gt;✅ Systém tlmenia nárazov&lt;/p&gt;&lt;p&gt;✅ Plná taška pripravená na tréning&lt;/p&gt;&lt;p&gt;✅ Stabilná a odolná základňa&lt;/p&gt;&lt;p&gt;✅ Schopnosť trénovať údery a kopy&lt;/p&gt;&lt;p&gt;✅ Ideálne do domácnosti, posilňovne a tréningových miestností&lt;/p&gt;&lt;p&gt;✅ Vhodné pre ženy aj mužov&lt;/p&gt;&lt;p&gt;✅ Tréning celého tela&lt;/p&gt;&lt;p&gt;✅ Profesionálny vzhľad a remeselná zručnosť&lt;/p&gt;&lt;p&gt;TRÉNUJTE AKO PROFESIONÁL&lt;/p&gt;&lt;p&gt;S výškou 180 cm taška umožňuje vykonávať širokú škálu techník:&lt;/p&gt;&lt;p&gt;✔ priame údery&lt;/p&gt;&lt;p&gt;✔ kosák&lt;/p&gt;&lt;p&gt;✔ háčiky&lt;/p&gt;&lt;p&gt;✔ koleno&lt;/p&gt;&lt;p&gt;✔ Nízke kopy&lt;/p&gt;&lt;p&gt;✔ Stredné a vysoké kopy&lt;/p&gt;&lt;p&gt;✔ Boxerské kombinácie&lt;/p&gt;&lt;p&gt;✔ Tréning rýchlosti a reflexov&lt;/p&gt;&lt;p&gt;Toto všestranné zariadenie vám umožní viesť plnohodnotný tréning bojových športov bez opustenia domova.&lt;/p&gt;&lt;p&gt;ZLEPŠENIE KONDÍCIE A ZNÍŽENIE STRESU&lt;/p&gt;&lt;p&gt;Pravidelný tréning na vaku pomáha:&lt;/p&gt;&lt;p&gt;&#128293; spaľovať kalórie&lt;/p&gt;&lt;p&gt;&#128293; Zlepšite výkon tela&lt;/p&gt;&lt;p&gt;&#128293; zvýšiť svalovú silu&lt;/p&gt;&lt;p&gt;&#128293; rozvíjať rýchlosť a koordináciu&lt;/p&gt;&lt;p&gt;&#128293; posilniť kondíciu&lt;/p&gt;&lt;p&gt;&#128293; efektívne znižujú stres a napätie&lt;/p&gt;&lt;p&gt;STAJŇOVÁ KONŠTRUKCIA&lt;/p&gt;&lt;p&gt;Na rozdiel od tradičných závesných tašiek nevyžaduje vŕtanie ani inštaláciu stropu. Môžete ho umiestniť do garáže, pivnice, domácej posilňovne alebo fitness klubu a začať trénovať kedykoľvek.&lt;/p&gt;&lt;p&gt;Pevná konštrukcia je navrhnutá na intenzívne používanie aj počas intenzívnych tréningov.&lt;/p&gt;&lt;p&gt;ŠPECIFIKÁCIA&lt;/p&gt;&lt;p&gt;• Typ: Stojaci boxovací vak&lt;/p&gt;&lt;p&gt;• Výška: 180 cm&lt;/p&gt;&lt;p&gt;• Systém: Proti otrasom&lt;/p&gt;&lt;p&gt;• Verzia: Plná / pripravená na školenie&lt;/p&gt;&lt;p&gt;• Určené použitie: box, MMA, kickbox, Muay Thai&lt;/p&gt;&lt;p&gt;• Použitie: Domov, posilňovňa, športový klub&lt;/p&gt;&lt;p&gt;• Tréning: Údery a kopy&lt;/p&gt;&lt;p&gt;IDEÁLNE PRE&lt;/p&gt;&lt;p&gt;✔ Začiatočníci&lt;/p&gt;&lt;p&gt;✔ Stredne pokročilý&lt;/p&gt;&lt;p&gt;✔ Pokročilí športovci&lt;/p&gt;&lt;p&gt;✔ Nadšenci bojových športov&lt;/p&gt;&lt;p&gt;✔ Ľudia, ktorí chcú zlepšiť svoju kondíciu&lt;/p&gt;&lt;p&gt;✔ Fitness a kardio tréning&lt;/p&gt;</DESCRIPTION>
@@ -6062,6 +6065,40 @@
     <CURRENCY>EUR</CURRENCY>
     <PRICE>31.85</PRICE>
     <PRICE_VAT>31.85</PRICE_VAT>
+    <VAT>23</VAT>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Sklad 2</NAME>
+          <VALUE>19</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Skladom</AVAILABILITY>
+    <VISIBLE>1</VISIBLE>
+    <LOGISTIC>
+      <WEIGHT>2.000</WEIGHT>
+    </LOGISTIC>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Otočná kozmetická stolička Sorella s operadlom – nastaviteľná, na kolieskach</NAME>
+    <SHORT_DESCRIPTION>Otočná kozmetická stolička s operadlom – nastaviteľná, na kolieskach Pohodlná a funkčná kozmetická stolička s tvarovaným sedadlom a operadlom, ideálna pre kozmetické salóny, kancelárie, tetovacie štúdiá, kúpele, kaderníctvo alebo kancelársku prácu.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Otočná kozmetická stolička s operadlom – nastaviteľná, na kolieskach&lt;/p&gt;&lt;p&gt;Pohodlná a funkčná kozmetická stolička s tvarovaným sedadlom a operadlom, ideálna pre kozmetické salóny, kancelárie, tetovacie štúdiá, kúpele, kaderníctvo alebo kancelársku prácu. Mäkké sedadlo poskytuje pohodlie počas práce a nastavenie výšky 42–52 cm umožňuje jednoduché nastavenie polohy podľa potrieb používateľa.&lt;/p&gt;&lt;p&gt;Stabilná, chrómovaná základňa je vybavená 360° otočnými kolieskami, ktoré umožňujú voľný pohyb. Praktická páka umožňuje rýchle nastavenie výšky a okrúhla opierka na nohy poskytuje pohodlnú oporu nôh.&lt;/p&gt;&lt;p&gt;Kľúčové vlastnosti: tvarované sedadlo 38 × 38 cm, hrúbka sedadla 5 cm, nastavenie výšky 42–52 cm, operadlo umiestnené 26 cm nad sedadlom, základňa s kolesami širokými 35 cm, 360° otočné kolesá, pohodlné operadlo, chrómová konštrukcia a praktická opierka na nohy.&lt;/p&gt;&lt;p&gt;SEO kľúčové slová: kozmetická stolička, kozmetická stolička, kozmetická stolička, stolička na operadlo, stolička na kolieskach, otočná stolička, kozmetická stolička, nastaviteľná stolička, kozmetická stolička, stolička do kozmetického salónu, kadernícka stolička, vozík na kolieskach.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>KUNERT</MANUFACTURER>
+    <VISIBILITY>visible</VISIBILITY>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <CATEGORIES>
+      <CATEGORY>KUNERT &gt; Domáce zariadenie &gt; Kozmetické stolice</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://kunert.world/img/products/18/98/1_max.jpg</IMAGE>
+    </IMAGES>
+    <CODE>KUNERT-1898</CODE>
+    <EXTERNAL_CODE>1898</EXTERNAL_CODE>
+    <EAN>5905629431974</EAN>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>37.50</PRICE>
+    <PRICE_VAT>37.50</PRICE_VAT>
     <VAT>23</VAT>
     <STOCK>
       <WAREHOUSES>
@@ -7493,18 +7530,18 @@
     </LOGISTIC>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Otočná kozmetická stolička s operadlom – nastaviteľná, na kolieskach</NAME>
+    <NAME>JOHN 120 CM Strong MMA Kickboxing tréningová taška Domáca posilňovňa</NAME>
     <MANUFACTURER>KUNERT</MANUFACTURER>
     <VISIBILITY>visible</VISIBILITY>
     <ITEM_TYPE>product</ITEM_TYPE>
     <CATEGORIES>
-      <CATEGORY>KUNERT &gt; Domáce zariadenie &gt; Kozmetické stolice</CATEGORY>
+      <CATEGORY>KUNERT &gt; Šport a cestovný ruch &gt; Bojové športy</CATEGORY>
     </CATEGORIES>
-    <CODE>KUNERT-1898</CODE>
-    <EXTERNAL_CODE>1898</EXTERNAL_CODE>
+    <CODE>KUNERT-1849</CODE>
+    <EXTERNAL_CODE>1849</EXTERNAL_CODE>
     <CURRENCY>EUR</CURRENCY>
-    <PRICE>37.50</PRICE>
-    <PRICE_VAT>37.50</PRICE_VAT>
+    <PRICE>50.30</PRICE>
+    <PRICE_VAT>50.30</PRICE_VAT>
     <VAT>23</VAT>
     <STOCK>
       <WAREHOUSES>
